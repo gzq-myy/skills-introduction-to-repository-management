@@ -1,0 +1,12 @@
+# Core functionality - changes here should be rare!
+/src/app.py @gzq-myy
+/src/backend/database.py @gzq-myy
+/src/backend/routers/auth.py @gzq-myy
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @gzq-myy
+
+
+
+
+
